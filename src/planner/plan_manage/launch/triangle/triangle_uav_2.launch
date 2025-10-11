@@ -10,7 +10,7 @@
     <!-- swarm topic transmitter bridge-->
     <include file="$(find swarm_bridge)/launch/bridge.launch">
         <arg name="drone_id" value="2"/>
-        <arg name="broadcast_ip" value="127.0.0.255"/>
+        <arg name="broadcast_ip" value="192.168.1.255"/>
     </include>
     <!-- <node name="rviz" pkg="rviz" type="rviz" args="-d $(find ego_planner)/launch/test_swarm_bridge/default.rviz" required="true" /> -->
 
